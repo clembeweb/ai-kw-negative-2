@@ -1,5 +1,16 @@
 {
+    "name": "ai-negative-kw-tool/ai-negative-kw-tool",
+    "description": "AI Negative KW Tool plugin",
+    "type": "wordpress-plugin",
     "require": {
-        "google/apiclient": "^2.12" 
+        "googleads/google-ads-php": "^19.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNegativeKW\\": "src/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
     }
 }

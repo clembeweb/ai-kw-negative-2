@@ -1,0 +1,7 @@
+{
+  "name": "ai-negative-kw-tool",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "phpunit"
+  }
+}
